@@ -1,0 +1,65 @@
+{
+  "telegram_token": "ВСТАВЬТЕ_ТОКЕН_ОТ_BOTFATHER",
+  "telegram_chat_id": "ВАШ_CHAT_ID",
+  "interval_seconds": 300,
+  "skip_existing_on_first_run": true,
+  "seen_file": "seen_orders.json",
+  "sources": {
+    "fl": {
+      "enabled": true,
+      "rss_categories": [
+        5
+      ],
+      "listing_urls": [
+        "https://www.fl.ru/projects/category/programmirovanie/",
+        "https://www.fl.ru/projects/category/programmirovanie/?page=2"
+      ]
+    },
+    "kwork": {
+      "enabled": false,
+      "categories": [
+        41
+      ],
+      "pages": 3
+    }
+  },
+  "filters": {
+    "keywords_include": [
+      "бот",
+      "парс",
+      "скрипт",
+      "python",
+      "питон",
+      "telegram",
+      "телеграм",
+      "автоматиз",
+      "google",
+      "таблиц",
+      "api",
+      "n8n",
+      "tradingview",
+      "pine",
+      "крипт",
+      "бирж"
+    ],
+    "keywords_exclude": [
+      "1с",
+      "1c",
+      "битрикс",
+      "накрут",
+      "просмотр",
+      "единовременная выплата",
+      "элитное подразделение",
+      "лабораторн",
+      "курсов",
+      "домофон",
+      "капч",
+      "заблокир",
+      "after effects",
+      "пресет"
+    ],
+    "min_budget": 1000,
+    "allow_no_budget": true,
+    "max_offers": 30
+  }
+}

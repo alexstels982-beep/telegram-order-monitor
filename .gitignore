@@ -1,0 +1,9 @@
+config.json
+seen_projects.json
+*.log
+.venv/
+__pycache__/
+seen_orders.json
+portfolio_card.md
+screenshots/
+.pytest_cache/
